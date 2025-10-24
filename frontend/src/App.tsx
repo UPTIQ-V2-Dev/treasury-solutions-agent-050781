@@ -8,6 +8,7 @@ import { AnalysisPage } from '@/pages/AnalysisPage';
 import { DashboardPage } from '@/pages/DashboardPage';
 import { RecommendationsPage } from '@/pages/RecommendationsPage';
 import { ReviewPage } from '@/pages/ReviewPage';
+import { AdminPage } from '@/pages/AdminPage';
 
 const queryClient = new QueryClient({
     defaultOptions: {
@@ -53,6 +54,10 @@ export const App = () => {
                             <Route
                                 path='review'
                                 element={<ReviewPage />}
+                            />
+                            <Route
+                                path='admin'
+                                element={<AdminPage />}
                             />
                         </Route>
                     </Routes>
